@@ -1,41 +1,40 @@
 {
   "last_Valorisation": {
-    "score": 15.306000000000001,
-    "val": "MVRV Z 0.37 \u00b7 NUPL 0.17",
-    "date": "2026-11-23"
+    "score": 9.710666666666667,
+    "val": "MVRV Z 0.22 \u00b7 NUPL 0.11",
+    "date": "2026-12-01"
   },
-  "etf_total": 610602.17859642,
+  "etf_total": 582143.2614227,
   "last_Flux ETF": {
-    "score": 81.34466195360754,
-    "val": "Flux distribution vs norme r\u00e9cente (z=-1.7)",
-    "date": "2026-11-23"
+    "score": 72.91341213202179,
+    "val": "Flux distribution vs norme r\u00e9cente (z=-1.3)",
+    "date": "2026-12-01"
   },
   "last_Rotation": {
-    "score": 6.3474837912345805,
-    "val": "Dom. BTC 58.1% \u00b7 ETH/BTC 0.0280",
-    "date": "2026-11-23"
+    "score": 7.9738611655644345,
+    "val": "Dom. BTC 57.6% \u00b7 ETH/BTC 0.0279",
+    "date": "2026-12-01"
   },
   "last_Pi Cycle Top": {
-    "score": 30.09300713113936,
+    "score": 30.46248127462285,
     "val": "111DMA / 2\u00d7350DMA = 0.51",
-    "date": "2026-11-23"
+    "date": "2026-12-01"
   },
   "last_Froth": {
     "score": 0.0,
-    "val": "Fear & Greed 11",
-    "date": "2026-11-23"
+    "val": "Fear & Greed 12",
+    "date": "2026-12-01"
   },
   "last_Liquidit\u00e9 globale": {
-    "score": 15.740523359760104,
-    "val": "M2 YoY +5.7% (sept. 2026)",
-    "date": "2026-11-23"
+    "score": 14.639496739878723,
+    "val": "M2 YoY +5.9% (oct. 2026)",
+    "date": "2026-12-01"
   },
   "last_band_idx": 0,
   "last_band": "ACCUMULATION",
   "ladder_hits": {},
-  "pi_ratio": 0.5106510499179755,
+  "pi_ratio": 0.5132373689223599,
   "etf_hist": [
-    16651.768974869978,
     5942.097427819972,
     -91.62866173998918,
     -9841.46618001,
@@ -46,8 +45,9 @@
     -2873.4833079000236,
     -11435.1737118999,
     -21488.103048900026,
-    -30912.86874008004
+    -30912.86874008004,
+    -28458.917173719965
   ],
-  "m2_yoy": 5.709912773373316,
-  "etf_date": "2026-11-23"
+  "m2_yoy": 5.893417210020213,
+  "etf_date": "2026-12-01"
 }
